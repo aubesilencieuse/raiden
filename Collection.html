@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reign of Serenity — Collection 2025</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body class="inner-page">
+
+  <nav class="navbar">
+    <a href="Index.html" class="logo">REIGN <span class="logo-of">of</span> SERENITY</a>
+    <div class="menu">
+      <a href="Index.html">Home</a>
+      <a href="Collection.html" class="active">Collection</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="#">About</a>
+    </div>
+  </nav>
+
+  <div class="hero-banner">
+    <img src="Images/Raiden-banner-collection.png" alt="Raiden Shogun">
+  </div>
+
+  <main class="page-content">
+
+    <p class="col-label">Édition Limitée · 2025</p>
+    <h1 class="col-title">Collection <em>Raiden Shogun</em></h1>
+
+    <div class="filter-row">
+      <button class="filter-btn active" data-type="all">Tout</button>
+      <button class="filter-btn" data-type="tshirt">T-Shirt</button>
+      <button class="filter-btn" data-type="short">Short</button>
+      <button class="filter-btn" data-type="other">Autres</button>
+    </div>
+
+    <div class="col-grid">
+      <div class="col-item" data-type="tshirt">
+        <div class="img-wrap"><img src="Images/Raiden-Top-1.png" alt="T-shirt 1"></div>
+        <h3>Raiden Shogun Impression T-Shirt</h3>
+        <p class="price">31 €</p>
+      </div>
+      <div class="col-item" data-type="tshirt">
+        <div class="img-wrap"><img src="Images/Raiden-Top-2.png" alt="T-shirt 2"></div>
+        <h3>Raiden Shogun Impression T-Shirt</h3>
+        <p class="price">31 €</p>
+      </div>
+      <div class="col-item" data-type="tshirt">
+        <div class="img-wrap"><img src="Images/Raiden-Top-3.png" alt="T-shirt 3"></div>
+        <h3>Raiden Shogun Impression T-Shirt</h3>
+        <p class="price">31 €</p>
+      </div>
+      <div class="col-item" data-type="tshirt">
+        <div class="img-wrap"><img src="Images/Raiden-Top-4.png" alt="T-shirt 4"></div>
+        <h3>Raiden Shogun Impression T-Shirt</h3>
+        <p class="price">31 €</p>
+      </div>
+      <div class="col-item" data-type="other">
+        <div class="img-wrap"><img src="Images/Tote-bag.png" alt="Tote Bag"></div>
+        <h3>Raiden Shogun Impression Canvas Tote Bag</h3>
+        <p class="price">23 €</p>
+      </div>
+      <div class="col-item" data-type="short">
+        <div class="img-wrap"><img src="Images/Raiden-Short.png" alt="Short"></div>
+        <h3>Raiden Shogun Impression Shorts</h3>
+        <p class="price">42 €</p>
+      </div>
+      <div class="col-item" data-type="other">
+        <div class="img-wrap"><img src="Images/Raiden-Bracelet.png" alt="Bracelet"></div>
+        <h3>Raiden Shogun Theme Impression Style Bracelet</h3>
+        <p class="price">10 €</p>
+      </div>
+      <div class="col-item" data-type="other">
+        <div class="img-wrap"><img src="Images/Raiden-Box.png" alt="Gift Box"></div>
+        <h3>«&nbsp;Reign of Serenity&nbsp;» Charging Kit Gift Box</h3>
+        <p class="price">72 €</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">Reign of Serenity</span>
+    <span class="footer-copy">© 2025 — Tous droits réservés</span>
+  </footer>
+
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.col-item');
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const type = btn.dataset.type;
+        items.forEach(item => {
+          item.style.display = (type === 'all' || item.dataset.type === type) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
